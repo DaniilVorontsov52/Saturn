@@ -1,0 +1,347 @@
+h1 {
+	color: #ffffff;
+}
+
+p {
+	color: #ffffff;
+}
+
+.down {
+	text-decoration: underline;
+}
+
+.hhh {
+	text-decoration: none;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	background-color: rgb(0, 0, 0);
+}
+
+.org {
+	border-top: solid #cd5120;
+}
+
+.ant {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.spa {
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.top {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	height: 5%;
+	border-bottom: solid #ffff;
+}
+
+.box1 {
+	display: flex;
+	flex-direction: row;
+}
+
+.box2 {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	width: 15%;
+}
+
+.mid {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	height: 80%;
+	height: 68vh;
+}
+
+.bot {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	height: 15%;
+}
+
+.cont2 {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	width: 80%;
+}
+
+.box3 {
+	display: flex;
+	flex-direction: column;
+}
+
+.box44 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 60%;
+}
+
+.photo1 {
+	width: 120%;
+	height: auto;
+}
+
+.box4 {
+	display: flex;
+	flex-direction: column;
+	width: 40%;
+}
+
+.txt {
+	display: flex;
+	flex-direction: column;
+	height: 30%;
+}
+
+.txp {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+}
+
+.txt {
+	display: flex;
+	flex-direction: column;
+	height: 30%;
+}
+
+.photo2 {
+	display: flex;
+	flex-direction: column;
+	width: 10%;
+	height: 10%;
+}
+
+.button {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 50%;
+}
+
+.b1 {
+	display: flex;
+	flex-direction: row;
+}
+
+.b2 {
+	display: flex;
+	flex-direction: row;
+}
+
+.b3 {
+	display: flex;
+	flex-direction: row;
+}
+
+.inf1 {
+	display: flex;
+	flex-direction: column;
+	width: 22%;
+	padding: 10px;
+	border: solid #ffff;
+}
+
+@media only screen and (max-width: 1000px) {
+	.top {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		height: 5%;
+	}
+
+	.box1 {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+	}
+
+	.box2 {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		width: 100%;
+	}
+
+	.mid {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		height: 95vh;
+	}
+
+	.bot {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		height: 10%;
+	}
+
+	.cont2 {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		width: 95%;
+		height: 50%;
+	}
+
+	.box3 {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.box44 {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		width: 100%;
+	}
+
+	.photo1 {
+		width: 100%;
+		height: auto;
+	}
+
+	.box4 {
+		display: flex;
+		flex-direction: row;
+		width: 100%;
+	}
+
+	.txt {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		width: 50%;
+	}
+
+	.button {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		height: 100%;
+		width: 50%;
+	}
+
+	.inf1 {
+		display: flex;
+		flex-direction: column;
+		width: 20%;
+		padding: 10px;
+		height: 50%;
+		font-size: 14px;
+		border: solid #ffff;
+	}
+}
+
+@media only screen and (max-width: 600px) {
+	.top {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		height: 5%;
+	}
+
+	.box1 {
+		display: flex;
+		flex-direction: row;
+		justify-content: start;
+	}
+
+	.box2 {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		width: 100%;
+	}
+
+	.mid {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		height: 120vh;
+	}
+
+	.bot {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		height: 10%;
+	}
+
+	.cont2 {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		flex-wrap: wrap;
+		width: 90%;
+		height: 50%;
+	}
+
+	.box3 {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.box44 {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		width: 100%;
+	}
+
+	.photo1 {
+		width: 100%;
+		height: auto;
+	}
+
+	.kkk {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.box4 {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		height: 100%;
+		width: 100%;
+	}
+
+	.txt {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		height: 100%;
+		width: 100%;
+	}
+
+	.button {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		width: 100%;
+	}
+
+	.inf1 {
+		display: flex;
+		flex-direction: column;
+		width: 40%;
+		height: 50%;
+		font-size: 14px;
+		padding: 10px;
+		border: solid #ffff;
+	}
+}
